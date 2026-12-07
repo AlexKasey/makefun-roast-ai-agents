@@ -6,11 +6,15 @@
 
 One line, at most 160 characters, roasting overhyped AI agents.
 
+The entry line lives in `entry.txt` and is printed by `main.py`; the two always match.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+If `entry.txt` is empty, the program exits with an error instead of printing nothing.
 
 ---
 
